@@ -85,5 +85,8 @@
       "origin": "变式：书 1.1 定义域内取值",
       "why": "sqrt(1+3) = sqrt(4) = 2。根号里要非负，所以定义域是 [-3,+inf)。"
     }
+  ],
+  "known_issues": [
+    "1.1-6 记为 correct=false，但那是判分器的 bug：当时代码只接受单个表达式，不接受 `(-1)²-3*(-1)= 4` 这种整条等式。用户答案实际正确。真实成绩是 7/7。详见 learning-records/0001-functions-pass.md。"
   ]
 }

@@ -1,0 +1,90 @@
+{
+  "section": "1.3",
+  "title": "函数的复合",
+  "retest": false,
+  "only": null,
+  "started_at": "2026-11-27T03:44:02",
+  "duration_sec": 187.0,
+  "total": 7,
+  "correct": 6,
+  "recovered": "原文件被 agent 误删；逐题答案与对错来自终端回显，逐题耗时当时未打印故为 null",
+  "items": [
+    {
+      "id": "1.3-1",
+      "type": "expr",
+      "prompt": "f(x) = x²，g(x) = x+1。求 f(g(2))。",
+      "given": "9",
+      "expected": "9",
+      "correct": true,
+      "elapsed_sec": null,
+      "origin": "变式：书 1.3 计算复合值",
+      "why": "从里往外：g(2)=3，再 f(3)=9。"
+    },
+    {
+      "id": "1.3-2",
+      "type": "expr",
+      "prompt": "同上（f(x)=x², g(x)=x+1）。求 (f∘g)(x)。",
+      "given": "(x+1)²",
+      "expected": "(x+1)^2",
+      "correct": true,
+      "elapsed_sec": null,
+      "origin": "变式：书 1.3 写出复合函数",
+      "why": "f(g(x)) = f(x+1) = (x+1)²。展开成 x²+2x+1 也对。"
+    },
+    {
+      "id": "1.3-3",
+      "type": "expr",
+      "prompt": "同上。求 (g∘f)(x)。",
+      "given": "x²+1",
+      "expected": "x^2+1",
+      "correct": true,
+      "elapsed_sec": null,
+      "origin": "变式：书 1.3 复合的顺序",
+      "why": "g(f(x)) = g(x²) = x²+1。注意和第 2 题不是同一个函数。"
+    },
+    {
+      "id": "1.3-4",
+      "type": "choice",
+      "prompt": "f(x) = sqrt(x)，g(x) = x-3。f(g(x)) 的定义域是？",
+      "given": "C",
+      "expected": "C. [3, +inf)，因为还要 x-3 >= 0",
+      "correct": true,
+      "elapsed_sec": null,
+      "origin": "变式：书 1.3 复合函数的定义域",
+      "why": "两个条件：x 在 D(g)=R 里（都满足），且 g(x)=x-3 在 D(f)=[0,+inf) 里 → x>=3。"
+    },
+    {
+      "id": "1.3-5",
+      "type": "set",
+      "prompt": "f(x) = 1/x，g(x) = x-2。求 f(g(x)) 的定义域。",
+      "given": "R\\{2}",
+      "expected": "R\\{2}",
+      "correct": true,
+      "elapsed_sec": null,
+      "origin": "变式：书 1.3 复合函数的定义域",
+      "why": "f(g(x)) = 1/(x-2)，除数不能为 0。"
+    },
+    {
+      "id": "1.3-6",
+      "type": "choice",
+      "prompt": "要确定 (f∘g)(x) 的定义域，只检查 x 是否在 g 的定义域里，够吗？",
+      "given": "A",
+      "expected": "A. 不够，还要 g(x) 落在 f 的定义域里",
+      "correct": true,
+      "elapsed_sec": null,
+      "origin": "书 1.3 复合函数定义域的两条件",
+      "why": "内层算得出来 ≠ 内层的结果能被外层接住。第二条是最常漏的。"
+    },
+    {
+      "id": "1.3-7",
+      "type": "expr",
+      "prompt": "拆开复合：y = sin(3x²+1)。求内层 u（写成 x 的表达式）。",
+      "given": "不懂内层u",
+      "expected": "3x^2+1",
+      "correct": false,
+      "elapsed_sec": null,
+      "origin": "变式：书 1.3 拆解复合函数",
+      "why": "内层 = 塞进 sin 括号里的整坨 = 3x^2+1；外层 = sin。拆得出来，后面链式法则才链得起来。"
+    }
+  ]
+}

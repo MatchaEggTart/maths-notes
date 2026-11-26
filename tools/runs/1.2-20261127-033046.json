@@ -1,0 +1,88 @@
+{
+  "section": "1.2",
+  "title": "反函数",
+  "retest": false,
+  "started_at": "2026-11-27T03:30:46",
+  "duration_sec": 400.1,
+  "total": 7,
+  "correct": 7,
+  "items": [
+    {
+      "id": "1.2-1",
+      "type": "choice",
+      "prompt": "f(x) = x²（定义域 R）。它有反函数吗？",
+      "given": "C",
+      "expected": "C. 没有，y=4 被 x=2 和 x=-2 同时打中",
+      "correct": true,
+      "elapsed_sec": 48.1,
+      "origin": "变式：书 1.2 反函数存在条件（水平线检验）",
+      "why": "水平线检验不过：一个输出对应两个输入，撤销时不知道该回哪一个。"
+    },
+    {
+      "id": "1.2-2",
+      "type": "choice",
+      "prompt": "记号 f⁻¹(x) 表示什么？",
+      "given": "A",
+      "expected": "A. f 的反函数",
+      "correct": true,
+      "elapsed_sec": 9.1,
+      "origin": "书 1.2 反函数记号",
+      "why": "上标 -1 在函数记号里是「反函数」，不是倒数。1/f(x) 另有写法，两者一般连值都不等。"
+    },
+    {
+      "id": "1.2-3",
+      "type": "expr",
+      "prompt": "f(x) = 2x + 3，求 f⁻¹(x)。（写成 x 的表达式）",
+      "given": "(x-3)/2",
+      "expected": "(x-3)/2",
+      "correct": true,
+      "elapsed_sec": 140.9,
+      "origin": "变式：书 1.2 求反函数",
+      "why": "y = 2x+3 解出 x = (y-3)/2，再交换字母。"
+    },
+    {
+      "id": "1.2-4",
+      "type": "expr",
+      "prompt": "f(x) = x³，求 f⁻¹(8)。",
+      "given": "2",
+      "expected": "2",
+      "correct": true,
+      "elapsed_sec": 7.9,
+      "origin": "变式：书 1.2 求反函数的值",
+      "why": "解 x³ = 8，实数解只有 x = 2。"
+    },
+    {
+      "id": "1.2-5",
+      "type": "set",
+      "prompt": "f(x) = 1/(x-2)。求 f⁻¹ 的定义域。（提示：不用先求反函数）",
+      "given": "R\\{0}",
+      "expected": "R\\{0}",
+      "correct": true,
+      "elapsed_sec": 108.9,
+      "origin": "变式：书 1.2 定义域与值域互换",
+      "why": "D(f⁻¹) = R(f)，而 1/(x-2) 的值域是 R\\{0}。"
+    },
+    {
+      "id": "1.2-6",
+      "type": "choice",
+      "prompt": "h(x) = x²，但定义域限定为 [0,+inf)。它的反函数是？",
+      "given": "B",
+      "expected": "B. sqrt(x)，定义域 [0,+inf)",
+      "correct": true,
+      "elapsed_sec": 32.5,
+      "origin": "变式：书 1.2 缩定义域后存在反函数",
+      "why": "缩定义域之后水平线检验通过；反函数的定义域 = h 的值域 = [0,+inf)，所以不是整个 R。"
+    },
+    {
+      "id": "1.2-7",
+      "type": "expr",
+      "prompt": "f(x) = 2x + 3，求 f⁻¹(f(5))。",
+      "given": "5",
+      "expected": "5",
+      "correct": true,
+      "elapsed_sec": 52.7,
+      "origin": "变式：书 1.2 f⁻¹(f(x))=x",
+      "why": "f⁻¹ 和 f 互为撤销，f⁻¹(f(5)) = 5，不用先算 f(5)。（算了也对：f(5)=13，(13-3)/2=5）"
+    }
+  ]
+}

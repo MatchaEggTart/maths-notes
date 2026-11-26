@@ -1,0 +1,108 @@
+{
+  "section": "1.5",
+  "title": "线性函数的图像",
+  "retest": false,
+  "only": null,
+  "started_at": "2026-11-27T04:25:30",
+  "duration_sec": 270.5,
+  "total": 8,
+  "correct": 4,
+  "items": [
+    {
+      "id": "1.5-1",
+      "type": "expr",
+      "prompt": "一直线过点 (1, 2) 和 (3, 8)。求斜率 m。",
+      "given": "2",
+      "reason": "",
+      "expected": "3",
+      "correct": false,
+      "elapsed_sec": 34.3,
+      "origin": "变式：书 1.5 由两点求斜率",
+      "why": "m = (8-2)/(3-1) = 6/2 = 3。"
+    },
+    {
+      "id": "1.5-2",
+      "type": "expr",
+      "prompt": "直线 y = 2x - 5 与 y 轴交点的 y 坐标是多少？",
+      "given": "(2.5,0)",
+      "reason": "",
+      "expected": "-5",
+      "correct": false,
+      "elapsed_sec": 24.2,
+      "origin": "变式：书 1.5 截距",
+      "why": "y 轴交点是 x = 0 处的点：y = 2*0 - 5 = -5，也就是截距 b。"
+    },
+    {
+      "id": "1.5-3",
+      "type": "expr",
+      "prompt": "一直线过点 (2, -1)，斜率 m = 4。求它的 y 轴截距 b。",
+      "given": "-9",
+      "reason": "",
+      "expected": "-9",
+      "correct": true,
+      "elapsed_sec": 35.8,
+      "origin": "变式：书 1.5 点斜式求截距",
+      "why": "b = y - mx = -1 - 4*2 = -9。点斜式：y + 1 = 4(x-2) → y = 4x - 9。"
+    },
+    {
+      "id": "1.5-4",
+      "type": "expr",
+      "prompt": "直线 y = 2x - 5 与 x 轴交点的 x 坐标是多少？",
+      "given": "(0,-5)",
+      "reason": "",
+      "expected": "5/2",
+      "correct": false,
+      "elapsed_sec": 12.5,
+      "origin": "变式：书 1.5 x 轴交点",
+      "why": "令 y = 0：0 = 2x - 5 → x = 5/2 = 2.5。写成 2.5 也算对。"
+    },
+    {
+      "id": "1.5-5",
+      "type": "choice",
+      "prompt": "一条直线的斜率是 3，另一条是 -1/3。这两条线是什么关系？",
+      "given": "A",
+      "reason": "没有关系",
+      "expected": "C. 垂直，因为 3 * (-1/3) = -1",
+      "correct": false,
+      "elapsed_sec": 69.2,
+      "origin": "变式：书 1.5 垂直直线的斜率关系",
+      "why": "垂直的条件是乘积 = -1。注意不是「相反数」：-3 才是 3 的相反数，那样不垂直。"
+    },
+    {
+      "id": "1.5-6",
+      "type": "choice",
+      "prompt": "直线 x = 4 是函数吗？",
+      "given": "B",
+      "reason": "猜的",
+      "expected": "B. 不是，一个 x 对应无穷多个 y",
+      "correct": true,
+      "elapsed_sec": 43.2,
+      "origin": "变式：书 1.5 垂直线不是函数",
+      "why": "x = 4 时 y 可以是任何值，违反「每个输入唯一输出」。它连 y = mx + b 都写不出来。"
+    },
+    {
+      "id": "1.5-7",
+      "type": "choice",
+      "prompt": "y = 5 这条直线的斜率和图像形状是？",
+      "given": "A",
+      "reason": "猜的",
+      "expected": "A. 斜率 0，一条水平线",
+      "correct": true,
+      "elapsed_sec": 22.3,
+      "origin": "变式：书 1.5 水平线的斜率",
+      "why": "y = 5 等价于 y = 0x + 5，m = 0。斜率 0 是水平，斜率不存在才是垂直。"
+    },
+    {
+      "id": "1.5-8",
+      "type": "expr",
+      "prompt": "一直线过点 (0, 3)，斜率 m = -2。求 x = 4 时 y 的值。",
+      "given": "-5",
+      "reason": "",
+      "expected": "-5",
+      "correct": true,
+      "elapsed_sec": 29.0,
+      "origin": "变式：书 1.5 由斜率和截距求值",
+      "why": "y = -2x + 3，代入 x = 4：y = -8 + 3 = -5。"
+    }
+  ]
+}

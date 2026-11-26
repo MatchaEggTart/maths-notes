@@ -1,0 +1,100 @@
+{
+  "section": "1.4",
+  "title": "奇函数和偶函数",
+  "retest": false,
+  "only": null,
+  "started_at": "2026-11-27T03:50:35",
+  "duration_sec": 156.7,
+  "total": 8,
+  "correct": 7,
+  "items": [
+    {
+      "id": "1.4-1",
+      "type": "expr",
+      "prompt": "【预热】把 y = (x^2-3)^5 写成 y = u^5 的形式。u 是什么？",
+      "given": "(x^2-3)",
+      "expected": "x^2-3",
+      "correct": true,
+      "elapsed_sec": 14.1,
+      "origin": "预热：书 1.3 拆解复合函数（LR-0003 约定每节开头抽一道）",
+      "why": "外层是 ( )^5，内层是 x^2-3。判断法：从外往里剥，最外层是最后才算的那一步。"
+    },
+    {
+      "id": "1.4-2",
+      "type": "choice",
+      "prompt": "f(x) = x^4 + 3x^2 是奇函数、偶函数，还是都不是？",
+      "given": "B",
+      "expected": "B. 偶函数，因为 f(-x) = f(x)",
+      "correct": true,
+      "elapsed_sec": 23.5,
+      "origin": "变式：书 1.4 判断奇偶",
+      "why": "f(-x) = x^4 + 3x^2 = f(x)。偶 + 偶 = 偶，也可以按规律直接判。"
+    },
+    {
+      "id": "1.4-3",
+      "type": "choice",
+      "prompt": "f(x) = x^3 + x 是奇函数、偶函数，还是都不是？",
+      "given": "B",
+      "expected": "A. 奇函数，因为 f(-x) = -f(x)",
+      "correct": false,
+      "elapsed_sec": 19.5,
+      "origin": "变式：书 1.4 判断奇偶",
+      "why": "f(-x) = -x^3 - x = -(x^3+x) = -f(x)。奇 + 奇 = 奇。注意项的次数是奇数，函数才是奇函数。"
+    },
+    {
+      "id": "1.4-4",
+      "type": "choice",
+      "prompt": "f(x) = x^2 + x 是奇函数、偶函数，还是都不是？",
+      "given": "B",
+      "expected": "B. 既非奇也非偶",
+      "correct": true,
+      "elapsed_sec": 17.4,
+      "origin": "变式：书 1.4 既非奇也非偶",
+      "why": "f(-x) = x^2 - x，既不等于 f(x) 也不等于 -f(x)。奇 + 偶 = 一般啥也不是。"
+    },
+    {
+      "id": "1.4-5",
+      "type": "choice",
+      "prompt": "f(x) = 0（零函数，定义域 R）属于哪一类？",
+      "given": "B",
+      "expected": "B. 既是奇函数又是偶函数",
+      "correct": true,
+      "elapsed_sec": 53.5,
+      "origin": "书 1.4 零函数是唯一既奇又偶的函数",
+      "why": "f(-x) = 0 = f(x) 满足偶；同时 0 = -0 也满足奇。两个定义都成立，所以两头都占。"
+    },
+    {
+      "id": "1.4-6",
+      "type": "expr",
+      "prompt": "已知 f 是偶函数，且 f(3) = 5。求 f(-3)。",
+      "given": "5",
+      "expected": "5",
+      "correct": true,
+      "elapsed_sec": 10.4,
+      "origin": "变式：书 1.4 偶函数定义的应用",
+      "why": "偶函数：f(-x) = f(x)，所以 f(-3) = f(3) = 5。"
+    },
+    {
+      "id": "1.4-7",
+      "type": "choice",
+      "prompt": "奇函数 × 偶函数 = ？（在两者定义域的交集上）",
+      "given": "A",
+      "expected": "A. 奇函数",
+      "correct": true,
+      "elapsed_sec": 12.6,
+      "origin": "变式：书 1.4 奇偶的运算规律",
+      "why": "设 f 奇、g 偶：h(-x) = f(-x)g(-x) = (-f(x))(g(x)) = -h(x)。"
+    },
+    {
+      "id": "1.4-8",
+      "type": "expr",
+      "prompt": "已知 f 是奇函数，且 f(4) = 6。求 f(-4)。",
+      "given": "-6",
+      "expected": "-6",
+      "correct": true,
+      "elapsed_sec": 5.7,
+      "origin": "变式：书 1.4 奇函数定义的应用",
+      "why": "奇函数：f(-x) = -f(x)，所以 f(-4) = -f(4) = -6。"
+    }
+  ]
+}

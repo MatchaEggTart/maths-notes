@@ -5,14 +5,13 @@
 
 ## 新会话从这里开始
 
-**这条给「没有任何上下文的新 agent」看。** 按顺序做，不要跳过：
+开场流程按 study skill 的「回到已有工作区」走（没加载就先加载 `study` skill）：读 MISSION →
+读最近 2-3 条 LR → 先做到期复习 → 下一课 = 最大课号 +1。**本工作区特异的部分只有这些：**
 
-1. 读 `MISSION.md` —— 为什么学，成功长什么样。
-2. 读 `learning-records/` 里编号最大的 2-3 份 —— 上次学到哪、哪里有缺口。
-3. 跑 `python3 tools/due.py` —— 有到期该重做的题就先让用户做掉，别急着开新课。
-4. 看 `docs/lessons/` 最大编号，下一课是它 +1；对应题库在 `tools/bank/<节号>.toml`。
-5. 用户跑完测试后，读 `tools/runs/` 里最新那份 JSON，写一条 `learning-records/`。
-6. 改判分器或题库，跑 `python3 tools/test_quiz.py`，必须全绿。
+- 到期复习：`python3 tools/due.py`；有到期该重做的就先让用户做掉，别急着开新课。
+- 下一课对应的题库在 `tools/bank/<节号>.toml`。
+- 用户跑完测试后，读 `tools/runs/` 里最新那份 JSON，再写 `learning-records/`。
+- 改判分器或题库，跑 `python3 tools/test_quiz.py`，必须全绿。
 
 用户说「继续」就够了，不需要他复述背景——背景都在这几个文件里。
 
